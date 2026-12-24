@@ -239,9 +239,9 @@
     document.getElementById('result').style.display = 'none';
     const clearedIds = getClearedIds();
     const wrongIds = getWrongIds();
-    const wrong = allQuestions.filter(q => wrongIds.includes(q.id) && !clearedIds.includes(q.id));
+    const wrong = allQuestions.filter(q => wrongIds.includes(q.id));
     const unsolved = allQuestions.filter(q => !wrongIds.includes(q.id) && !clearedIds.includes(q.id));
-    const solved = allQuestions.filter(q => clearedIds.includes(q.id));
+    const solved = allQuestions.filter(q => clearedIds.includes(q.id) && !wrongIds.includes(q.id));
     const selection = shuffle([...wrong])
       .concat(shuffle([...unsolved]), shuffle([...solved]))
       .slice(0, QUESTION_COUNT);

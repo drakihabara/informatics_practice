@@ -6,52 +6,52 @@ ID,問題文,選択肢1,選択肢2,選択肢3,選択肢4,正解番号,解説
 <h1>おいしいパン屋さん</h1>",終了タグ,セレクタ,開始タグ,値,3,内容の前に書くのが開始タグです。
 5,"次のHTMLで、</h1> の部分を何というか。
 <h1>おいしいパン屋さん</h1>",開始タグ,終了タグ,プロパティ,値,2,内容の後ろに書き、/ が付くのが終了タグです。
-6,"次のCSSで、見た目を変える部分を決めている h1 を何というか。
-h1 {
-  color: red;
+6,"次のCSSで、見た目を変える部分を決めている h2 を何というか。
+h2 {
+  color: blue;
 }",セレクタ,プロパティ,値,終了タグ,1,「どこの」見た目を変えるかを決めるのがセレクタです。
 7,"次のCSSで、見た目の変え方を決めている color を何というか。
-h1 {
-  color: red;
+h2 {
+  color: blue;
 }",セレクタ,値,開始タグ,プロパティ,4,「何を」変えるかを決めるのがプロパティです。color は文字の色です。
-8,"次のCSSで、見た目の変え具合を決めている red を何というか。
-h1 {
-  color: red;
-}",セレクタ,プロパティ,値,開始タグ,3,「どのくらい・どのように」変えるかを決めるのが値です。red は赤です。
+8,"次のCSSで、見た目の変え具合を決めている blue を何というか。
+h2 {
+  color: blue;
+}",セレクタ,プロパティ,値,開始タグ,3,「どのくらい・どのように」変えるかを決めるのが値です。blue は青です。
 9,"文字の色を黄色に変えるとき、空欄に入るプロパティ名はどれか。
 h1 {
   （　　）: yellow;
 }",font-family,color,background-image,border-color,2,color は文字の色を変えます。
 10,"文字の種類（フォント）を変えるとき、空欄に入るプロパティ名はどれか。
 h1 {
-  （　　）: lobster;
-}",font-family,font-size,text-align,color,1,font-family はフォント（文字の種類）を変えます。lobster はフォントの名前です。
-11,"文字を中央にそろえるとき、空欄に入るプロパティ名はどれか。
+  （　　）: serif;
+}",font-family,font-size,text-align,color,1,font-family はフォント（文字の種類）を変えます。serif は明朝体のような文字の種類です。
+11,"文字を右にそろえるとき、空欄に入るプロパティ名はどれか。
 h1 {
-  （　　）: center;
-}",position,font-size,margin,text-align,4,text-align は文字をそろえます。center は中央です。
-12,"線の種類を実線に変えるとき、空欄に入るプロパティ名はどれか。
+  （　　）: right;
+}",position,font-size,margin,text-align,4,text-align は文字をそろえます。right は右です。
+12,"線の種類を点線に変えるとき、空欄に入るプロパティ名はどれか。
 h1 {
-  （　　）: solid;
-}",border-width,border-color,border-style,border-radius,3,border-style は線の種類を変えます。solid は実線です。
-13,"線の太さを10pxに変えるとき、空欄に入るプロパティ名はどれか。
+  （　　）: dotted;
+}",border-width,border-color,border-style,border-radius,3,border-style は線の種類を変えます。dotted は点線です。
+13,"線の太さを4pxに変えるとき、空欄に入るプロパティ名はどれか。
 h1 {
-  （　　）: 10px;
+  （　　）: 4px;
 }",border-style,border-width,border-color,border-radius,2,border-width は線の太さを変えます。
 14,"角を丸めるとき、空欄に入るプロパティ名はどれか。
 h1 {
-  （　　）: 90px;
+  （　　）: 25px;
 }",border-radius,border-style,border-width,height,1,border-radius は角を丸めます。値が大きいほど丸くなります。
-15,"箱の高さを450pxに変えるとき、空欄に入るプロパティ名はどれか。
+15,"箱の高さを380pxに変えるとき、空欄に入るプロパティ名はどれか。
 header {
-  （　　）: 450px;
+  （　　）: 380px;
 }",width,font-size,margin,height,4,height は高さを変えます。横幅は width です。
 16,"外がわにまとめて余白をつけるとき、空欄に入るプロパティ名はどれか。
-.small {
-  （　　）: 20px;
+.card {
+  （　　）: 24px;
 }",padding,height,margin,border-width,3,外がわの余白は margin、内がわの余白は padding です。
-17,カラーコード「#FFFFFF」はどんな色か。,黒色,白色,黄色,水色,2,赤・緑・青がどれも最大の FF なので、白色になります。
-18,カラーコード「#FFCC11」はどんな色か。,黄色,白色,黒色,水色,1,赤（FF）と緑（CC）が強く、青（11）が弱いので、黄色になります。
+17,カラーコード「#000000」はどんな色か。,黒色,白色,黄色,水色,1,赤・緑・青がどれも最小の 00 なので、黒色になります。どれも最大の FF なら白色です。
+18,カラーコード「#FFDD22」はどんな色か。,黄色,白色,黒色,水色,1,赤（FF）と緑（DD）が強く、青（22）が弱いので、黄色になります。
 19,画像や文字などのパーツを、1つの箱にまとめるために使うタグはどれか。,<a>,<img>,<br>,<div>,4,div はパーツをまとめる箱を作るタグです。
 20,"次のCSSボックスの全幅は何pxか。ただし、枠線は無いものとする。
 width: 300px;
@@ -59,15 +59,15 @@ padding: 10px;",300px,310px,320px,330px,3,padding は左右の両方につくの
 21,CSSボックスを左に寄せて、横に並べるための記述はどれか。,clear: left;,float: left;,text-align: left;,padding-left: 0px;,2,float: left; で、箱が左から順に横に並びます。
 22,「float: left;」の効果を打ち消すために、次の要素に書く記述はどれか。,clear: left;,text-align: left;,padding-left: 0px;,float: left;,1,clear: left; で、左に寄せた箱の回り込みをやめます。
 23,"箱に影をつくるとき、空欄に入るプロパティ名はどれか。
-（　　）: 8px 12px 16px #000000;",border-radius,background-image,transform,box-shadow,4,box-shadow は箱に影をつけます。
+（　　）: 8px 12px 16px #333333;",border-radius,background-image,transform,box-shadow,4,box-shadow は箱に影をつけます。
 24,"次のCSSで、「8px」は影の何を決めているか。
-box-shadow: 8px 12px 16px #000000;",縦のずれ,ぼかし,横のずれ,影の色,3,値は、横・縦・ぼかし・色の順に書きます。1つ目の値は横のずれです。
+box-shadow: 8px 12px 16px #333333;",縦のずれ,ぼかし,横のずれ,影の色,3,値は、横・縦・ぼかし・色の順に書きます。1つ目の値は横のずれです。
 25,"次のCSSで、「12px」は影の何を決めているか。
-box-shadow: 8px 12px 16px #000000;",横のずれ,縦のずれ,ぼかし,影の色,2,値は、横・縦・ぼかし・色の順に書きます。2つ目の値は縦のずれです。
+box-shadow: 8px 12px 16px #333333;",横のずれ,縦のずれ,ぼかし,影の色,2,値は、横・縦・ぼかし・色の順に書きます。2つ目の値は縦のずれです。
 26,"次のCSSで、「16px」は影の何を決めているか。
-box-shadow: 8px 12px 16px #000000;",ぼかし,横のずれ,縦のずれ,影の色,1,値は、横・縦・ぼかし・色の順に書きます。3つ目の値はぼかしです。
-27,"次のCSSで、「#000000」は影の何を決めているか。
-box-shadow: 8px 12px 16px #000000;",横のずれ,縦のずれ,ぼかし,影の色,4,値は、横・縦・ぼかし・色の順に書きます。4つ目の値は影の色です。
+box-shadow: 8px 12px 16px #333333;",ぼかし,横のずれ,縦のずれ,影の色,1,値は、横・縦・ぼかし・色の順に書きます。3つ目の値はぼかしです。
+27,"次のCSSで、「#333333」は影の何を決めているか。
+box-shadow: 8px 12px 16px #333333;",横のずれ,縦のずれ,ぼかし,影の色,4,値は、横・縦・ぼかし・色の順に書きます。4つ目の値は影の色です。
 28,"表を作るとき、最初の行の空欄に入るタグはどれか。
 （　　）
   <tr>
@@ -91,7 +91,7 @@ box-shadow: 8px 12px 16px #000000;",横のずれ,縦のずれ,ぼかし,影の�
     <td>メロンパン</td> <td>150円</td>
   </tr>
 （　　）",<table>,</ul>,</table>,</section>,3,<table> で始めた表は、</table> で終わります。
-33,<div> を使って作ったスペースに「big」という class を設定する記述はどれか。,"<div big=""class"">","<div class=""big"">","<class div=""big"">",<div class:big>,2,"タグの名前のあとに、class=""名前"" と書きます。"
+33,<div> を使って作ったスペースに「wide」という class を設定する記述はどれか。,"<div wide=""class"">","<div class=""wide"">","<class div=""wide"">",<div class:wide>,2,"タグの名前のあとに、class=""名前"" と書きます。"
 34,指定したセレクタの場所を -10度回転させるCSSの記述はどれか。,transform: rotate(-10deg);,rotate: transform(-10deg);,transform: -10deg;,transform(rotate: -10deg);,1,transform: のあとに rotate(角度) と書きます。deg は角度の単位「度」です。
 35,"次のCSSで、「3px」の部分だけを指定するプロパティはどれか。
 border: 3px solid #ff0000;",border-style,border-color,border-radius,border-width,4,border は、線の太さ・種類・色をまとめて書けます。「3px」は線の太さです。
@@ -103,44 +103,44 @@ border: 3px solid #ff0000;",border-width,border-color,border-style,border-radius
 39,表の余分な線やスペースを消すCSSの記述はどれか。,border-style: collapse;,border-radius: collapse;,border-width: 100%;,border-collapse: collapse;,4,border-collapse: collapse; です。table に指定します。
 40,表に「width: 100%;」を指定すると、どのような効果があるか。,画面の高さいっぱいに広がる,文字の大きさが100pxになる,画面の横幅いっぱいに広がる,表の余分な線が消える,3,width は横幅です。100% で横幅いっぱいになります。
 41,表を画面の横幅いっぱいに広げるCSSの記述はどれか。,height: 100%;,width: 100%;,font-size: 100%;,padding: 100%;,2,横幅は width です。height は高さです。
-42,access という名前の class をつけた section を作るとき、1行目の記述はどれか。,"<section class=""access"">","<section access=""class"">","<class section=""access"">","<access class=""section"">",1,"< のあとにタグの名前 section を書き、class=""access"" と続けて > で閉じます。"
+42,menu という名前の class をつけた section を作るとき、1行目の記述はどれか。,"<section class=""menu"">","<section menu=""class"">","<class section=""menu"">","<menu class=""section"">",1,"< のあとにタグの名前 section を書き、class=""menu"" と続けて > で閉じます。"
 43,"「・」のつくリストを作るとき、空欄に入るものはどれか。
 （　　）
-  <li>住所：オペラ通り 155</li>
-  <li>営業時間：8:00～18:00</li>
+  <li>住所：ひばり通り 82</li>
+  <li>営業時間：9:00～17:00</li>
 </ul>",<li>,<table>,<nav>,<ul>,4,「・」のつくリスト全体は <ul> と </ul> で囲みます。
 44,"「・」のつくリストを作るとき、空欄に入るものはどれか。
 <ul>
-  （　　）住所：オペラ通り 155</li>
-  <li>営業時間：8:00～18:00</li>
+  （　　）住所：ひばり通り 82</li>
+  <li>営業時間：9:00～17:00</li>
 </ul>",<ul>,<td>,<li>,<th>,3,リストの1つずつの項目は <li> と </li> で囲みます。
 45,"「・」のつくリストを作るとき、空欄に入るものはどれか。
 <ul>
-  <li>住所：オペラ通り 155（　　）
-  <li>営業時間：8:00～18:00</li>
+  <li>住所：ひばり通り 82（　　）
+  <li>営業時間：9:00～17:00</li>
 </ul>",<li>,</li>,</ul>,</td>,2,<li> で始めた項目は </li> で終わります。
 46,"「・」のつくリストを作るとき、空欄に入るものはどれか。
 <ul>
-  <li>住所：オペラ通り 155</li>
-  <li>営業時間：8:00～18:00</li>
+  <li>住所：ひばり通り 82</li>
+  <li>営業時間：9:00～17:00</li>
 （　　）",</ul>,<ul>,</li>,</table>,1,<ul> で始めたリストは </ul> で終わります。
 47,"リストのマーカー（・）を消すCSSの記述で、空欄に入る語句はどれか。
 list-style-（　　）: none;",mark,left,size,type,4,list-style-type: none; で、リストのマーカーが消えます。
 48,"ulタグにはじめから付いている左のスペースを打ち消す記述で、空欄に入る語句はどれか。
 （　　）-left: 0px;",border,text,padding,list,3,padding-left は左の内がわの余白です。0px にすると余白がなくなります。
-49,背景画像の位置を上部中央にするCSSの記述はどれか。,background-repeat: top center;,background-position: top center;,background-image: top center;,text-align: top center;,2,background-position は背景画像の位置を決めます。top は上、center は中央です。
+49,背景画像の位置を下部中央にするCSSの記述はどれか。,background-repeat: bottom center;,background-position: bottom center;,background-image: bottom center;,text-align: bottom center;,2,background-position は背景画像の位置を決めます。bottom は下、center は中央です。
 50,ナビゲーション（ページ内の案内のメニュー）を作るHTMLタグはどれか。,<nav>,<header>,<ul>,<div>,1,nav は navigation（案内）を短くした名前です。
-51,shop という class のついた <section> タグに、shop という id 属性もつける記述はどれか。,"<section class=""shop id"">","<section class=""shop"" #shop>","<id=""shop"" section class=""shop"">","<section class=""shop"" id=""shop"">",4,"class=""shop"" のあとに空白をあけて id=""shop"" と書きます。"
+51,news という class のついた <section> タグに、news という id 属性もつける記述はどれか。,"<section class=""news id"">","<section class=""news"" #news>","<id=""news"" section class=""news"">","<section class=""news"" id=""news"">",4,"class=""news"" のあとに空白をあけて id=""news"" と書きます。"
 52,リンクの下線を消すCSSの記述はどれか。,border-style: none;,list-style-type: none;,text-decoration: none;,text-align: none;,3,text-decoration は文字の下線などのかざりを決めます。none で消えます。
 53,ナビゲーションのリンクに、マウスでさわった時の見た目を変えるセレクタはどれか。,nav a:touch,nav a:hover,nav a:none,nav a:float,2,hover は、マウスの矢印がリンクの上にのっている状態です。
 54,「良いWebサイト」の条件として、当てはまらないものはどれか。,文字と背景がほとんど同じ色で、読みにくいこと,見やすいレイアウトであること,情報が正確であること,サイトの目的に合っていること,1,見やすいこと、情報が正確なこと、目的に合っていることが大切です。
-55,カラーコード「#a52a2a」はどんな色か。英語で書いたものを選びなさい。,white,yellow,blue,brown,4,#a52a2a は茶色（brown）です。
-56,「wood.jpg」というファイルを背景画像に指定するCSSの記述はどれか。,background-image: src(wood.jpg);,background-color: url(wood.jpg);,background-image: url(wood.jpg);,background-position: url(wood.jpg);,3,background-image: のあとに url(ファイル名) と書きます。
-57,title という class のついた「商品メニュー」の見出しを、h2タグで作る記述はどれか。,"<h2 title=""class"">商品メニュー</h2>","<h2 class=""title"">商品メニュー</h2>","<title class=""h2"">商品メニュー</title>","<h2 class=""title"">商品メニュー<h2>",2,"開始タグの中に class=""title"" と書き、最後は終了タグ </h2> で閉じます。"
-58,"h3見出しの文字の大きさを50pxにするとき、空欄に入るものはどれか。
-.access h3 {
+55,カラーコード「#ffa500」はどんな色か。英語で書いたものを選びなさい。,white,blue,green,orange,4,赤（ff）が最も強く、緑（a5）が中くらい、青（00）が無いので、オレンジ色（orange）です。
+56,「sky.jpg」というファイルを背景画像に指定するCSSの記述はどれか。,background-image: src(sky.jpg);,background-color: url(sky.jpg);,background-image: url(sky.jpg);,background-position: url(sky.jpg);,3,background-image: のあとに url(ファイル名) と書きます。
+57,name という class のついた「本日のおすすめ」の見出しを、h2タグで作る記述はどれか。,"<h2 name=""class"">本日のおすすめ</h2>","<h2 class=""name"">本日のおすすめ</h2>","<name class=""h2"">本日のおすすめ</name>","<h2 class=""name"">本日のおすすめ<h2>",2,"開始タグの中に class=""name"" と書き、最後は終了タグ </h2> で閉じます。"
+58,"h3見出しの文字の大きさを40pxにするとき、空欄に入るものはどれか。
+.menu h3 {
   （　　）
-}",font-size: 50px;,font-family: 50px;,height: 50px;,width: 50px;,1,文字の大きさは font-size です。
+}",font-size: 40px;,font-family: 40px;,height: 40px;,width: 40px;,1,文字の大きさは font-size です。
 59,サイトの一番下の箱を作るタグはどれか。,<header>,<footer>,<section>,,2,foot（足）なので一番下の箱です。header は一番上の箱です。
 60,コピーライトマーク（©）を表示するために、HTMLに書くものはどれか。,&right;,&mark;,&copy;,&c;,3,copyright（著作権）の copy を、& と ; ではさみます。
 61,背景画像の繰り返しを止めるCSSの記述はどれか。,background-position: no-repeat;,background-repeat: no-repeat;,background-image: no-repeat;,background-repeat: stop;,2,repeat は「繰り返す」という意味です。no-repeat で1回だけ表示します。
@@ -153,31 +153,44 @@ list-style-（　　）: none;",mark,left,size,type,4,list-style-type: none; で
   <title></title>
 </（　　）>",header,h1,head,body,3,head には、文字コードやタイトルなど、ページの設定を書きます。ページの上の部分を作る header とは別のものです。
 65,<html> で始めたHTMLの、一番最後の行に書くものはどれか。,</head>,</html>,</h1>,<html>,2,<html> で始めたら </html> で終わります。
-66,"CSSで .shop と書いて見た目を変えるとき、HTMLの空欄に入るものはどれか。
-<section （　　）=""shop"">",class,src,width,href,1,"CSSの「.名前」は、class=""名前"" のついた場所を指します。"
-67,"画像 marsa.png を表示するとき、空欄に入るものはどれか。
-<img （　　）=""img/marsa.png"" width=""200"">",href,class,id,src,4,src で画像ファイルの場所を指定します。
-68,"画像を横幅500pxで表示するとき、空欄に入るものはどれか。
-<img src=""img/cro-big.jpg"" （　　）=""500"">",height,size,width,class,3,width は横幅です。height は高さです。
+66,"CSSで .news と書いて見た目を変えるとき、HTMLの空欄に入るものはどれか。
+<section （　　）=""news"">",class,src,width,href,1,"CSSの「.名前」は、class=""名前"" のついた場所を指します。"
+67,"画像 shop.png を表示するとき、空欄に入るものはどれか。
+<img （　　）=""img/shop.png"" width=""320"">",href,class,id,src,4,src で画像ファイルの場所を指定します。
+68,"画像を横幅360pxで表示するとき、空欄に入るものはどれか。
+<img src=""img/cake.jpg"" （　　）=""360"">",height,size,width,class,3,width は横幅です。height は高さです。
 69,"<div> の箱を閉じるとき、空欄に入るものはどれか。
-<div class=""small"">
-  <h3>こだわりライ麦パン</h3>
-（　　）",<div>,</div>,</h3>,</small>,2,<div> で始めた箱は </div> で閉じます。class の名前では閉じません。
-70,"背景を白色にするとき、空欄に入るものはどれか。
-background-color: （　　）;",#ffffff,#000000,#ffcc11,#a52a2a,1,白色のカラーコードは #ffffff です。
+<div class=""card"">
+  <h3>いちごのタルト</h3>
+（　　）",<div>,</div>,</h3>,</card>,2,<div> で始めた箱は </div> で閉じます。class の名前では閉じません。
+70,"文字の色を白色にするとき、空欄に入るものはどれか。
+.menu p {
+  color: （　　）;
+}",#ffffff,#000000,#ffdd22,#ffa500,1,赤・緑・青がどれも最大の ff なので、白色は #ffffff です。
 71,"画像を右に寄せて、文章を回り込ませるとき、空欄に入るものはどれか。
-.shop img {
+.news img {
   （　　）: right;
 }",clear,text-align,transform,float,4,float は画像や箱を寄せて、回り込ませます。clear は回り込みをやめます。
-72,"class=""photo"" の中の h3 だけ文字の色を変えるとき、空欄に入るものはどれか。
+72,"class=""menu"" の中の h3 だけ文字の色を変えるとき、空欄に入るものはどれか。
 （　　） h3 {
-  color: #663300;
-}",#photo,photo,.photo,<photo>,3,class は「.名前」と書きます。「#名前」は id のときの書き方です。
+  color: #004488;
+}",#menu,menu,.menu,<menu>,3,class は「.名前」と書きます。「#名前」は id のときの書き方です。
 73,"線の色を黄色に変えるとき、空欄に入るプロパティ名はどれか。
-.photo h2 {
-  （　　）: #ffcc11;
+.menu h2 {
+  （　　）: #ffdd22;
 }",border-width,border-color,border-style,border-radius,2,border-color は線の色を変えます。
 74,"箱の内がわに余白をつけるとき、空欄に入るプロパティ名はどれか。
-.small {
-  （　　）: 15px;
+.card {
+  （　　）: 12px;
 }",padding,margin,width,height,1,内がわの余白は padding、外がわの余白は margin です。
+75,「cake.jpg」という画像ファイルを、横幅300pxで表示させるHTMLはどれか。,"<img src=""cake.jpg"" width=""300"">","<img href=""cake.jpg"" width=""300"">","<img src=""cake.jpg"" height=""300"">","<a src=""cake.jpg"" width=""300"">",1,画像は img タグです。src でファイルを、width で横幅を指定します。
+76,"文章を途中で改行するとき、空欄に入るタグはどれか。
+<p>
+  1950年に小さな店から始まりました。（　　）
+  今の店長で3代目です。
+</p>",</p>,<br>,<li>,<nav>,2,br は改行（break）のタグです。終了タグはいりません。
+77,"見出しの行を正しく閉じるとき、空欄に入るものはどれか。
+<header>
+  <h1>みどり書店（　　）
+</header>",<h1>,</header>,</h1>,</h2>,3,<h1> で始めた見出しは </h1> で閉じます。
+78,Webサイトを作る2つの言語のうち、表示させたい文章や画像などの内容を書いていくものはどれか。,HTML,CSS,Python,SQL,1,内容を書くのが HTML、色や文字などの見た目を変えるのが CSS です。
